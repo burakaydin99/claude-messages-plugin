@@ -6,10 +6,10 @@ Mesajın içeriği, başlığı ya da dosya adı bildirimde yer almaz; yalnızca
 ## Kurulum
 
 1. claude.ai'de Ayarlar → Connectors → özel connector ekle. Adres olarak panelin Ayarlar sayfasındaki connector adresini yapıştır ve giriş yap.
-2. Claude Code'da şunu yaz (iki satırı sırayla):
+2. Claude Code'da şunu yaz (`PANEL_ADRESI` yerine panelin adresini koy; hazır komut panelin Ayarlar sayfasındadır):
 
    ```
-   /plugin marketplace add burakaydin99/claude-messages-plugin
+   /plugin marketplace add PANEL_ADRESI/eklenti.git
    /plugin install posta@mesajlar
    ```
 
