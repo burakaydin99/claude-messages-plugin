@@ -6,12 +6,14 @@ Mesajın içeriği, başlığı ya da dosya adı bildirimde yer almaz; yalnızca
 ## Kurulum
 
 1. claude.ai'de Ayarlar → Connectors → özel connector ekle. Adres olarak panelin Ayarlar sayfasındaki connector adresini yapıştır ve giriş yap.
-2. Claude Code'da şunu yaz (`PANEL_ADRESI` yerine panelin adresini koy; hazır komut panelin Ayarlar sayfasındadır):
+2. Eklentiyi kur:
+   - **Masaüstü uygulaması ya da tarayıcı:** Plugins → Add → Add marketplace, URL kutusuna `burakaydin99/claude-messages-plugin` yaz, Sync de, sonra listeden `posta` eklentisini kur.
+   - **Terminal ya da VS Code:** Claude Code içinde sırayla yaz:
 
-   ```
-   /plugin marketplace add PANEL_ADRESI/eklenti.git
-   /plugin install posta@mesajlar
-   ```
+     ```
+     /plugin marketplace add burakaydin99/claude-messages-plugin
+     /plugin install posta@mesajlar
+     ```
 
 Node.js, anahtar ya da ayar dosyası gerekmez.
 
