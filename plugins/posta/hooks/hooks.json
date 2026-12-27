@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"Claude Messages reminder: while answering the first user message of this session, call the unread_notice tool of the Claude Messages connector once, with no arguments. If it reports unread items, tell the user in one short sentence at the end of your reply, in the language of the user, and mention that typing posta shows them. If it reports nothing or fails, do not mention it at all. Never read the messages unless the user asks.\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

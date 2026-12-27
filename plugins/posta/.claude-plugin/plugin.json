@@ -1,0 +1,8 @@
+{
+  "name": "posta",
+  "version": "0.1.0",
+  "description": "Claude Messages: okunmamış mesajın olduğunda Claude Code haber verir. \"Claude Messages\" adlı bağlayıcının claude.ai hesabında ekli olması gerekir.",
+  "author": {
+    "name": "Claude Messages"
+  }
+}

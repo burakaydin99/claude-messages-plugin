@@ -1,0 +1,14 @@
+{
+  "name": "mesajlar",
+  "owner": {
+    "name": "Claude Messages"
+  },
+  "plugins": [
+    {
+      "name": "posta",
+      "source": "./plugins/posta",
+      "description": "Claude Messages: okunmamış mesajın olduğunda Claude Code haber verir."
+    }
+  ],
+  "description": "Claude Messages için Claude Code eklentisi."
+}
